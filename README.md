@@ -12,7 +12,7 @@ A comprehensive **Retrieval-Augmented Generation (RAG)** system designed specifi
     * OCR‑based extraction from scanned PDFs (powered by `Vintern‑1B‑v3_5`).
 * **Reverse HyDE Indexing:** For each document chunk, a hypothetical question is generated via an LLM and embedded. This drastically improves retrieval relevance by mapping queries to expected questions rather than raw text.
 * **Vector Database:** Qdrant (Cloud or Local) utilizing 768‑dimensional embeddings.
-* **Advanced Reranking:** Fine‑tuned cross‑encoder (`KhoaUIT/Halong-CrossEncoder-UIT-R2GQA`) to re‑order and score retrieved chunks.
+* **Advanced Embedding Model:** Fine‑tuned embedding model (`dangvantuan/vietnamese-document-embedding`).
 * **Adaptive Retrieval Routing (LangGraph):**
     * *Correct:* High‑confidence chunks → Refine → Generate.
     * *Ambiguous:* Moderate confidence → Refine + Web Search → Generate.
